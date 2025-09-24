@@ -1,0 +1,25 @@
+{
+  "name": "o1js-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmarking o1js circuits with v8 inspection",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "benchmark": "node --inspect --expose-gc dist/index.js",
+    "benchmark:profile": "node --prof --expose-gc dist/index.js",
+    "dev": "pnpm run build && pnpm run benchmark"
+  },
+  "keywords": ["o1js", "benchmark", "zk-snarks", "performance"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "o1js": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
